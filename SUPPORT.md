@@ -1,6 +1,6 @@
 # AIMORA support
 
-- Read the [AIMORA documentation](https://aimora-dev.github.io/AIMORADocs/)
+- Read the [AIMORA documentation](https://aimora-dev.github.io/AIMORAResources/)
   for installation, APIs, examples, and current capability boundaries.
 - Use [AIMORA Discussions](https://github.com/AIMORA-dev/AIMORA.jl/discussions)
   for questions, research ideas, study requests, and cross-repository design.

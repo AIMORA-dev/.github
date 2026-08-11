@@ -1,0 +1,40 @@
+name: Reusable Node smoke
+
+on:
+  workflow_call:
+    inputs:
+      node-version:
+        description: Node version installed for the caller
+        required: false
+        default: '22'
+        type: string
+      runner:
+        description: GitHub-hosted runner label
+        required: false
+        default: ubuntu-latest
+        type: string
+      working-directory:
+        description: Repository-relative working directory
+        required: false
+        default: .
+        type: string
+      test-command:
+        description: Caller-owned smoke command
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ inputs.runner }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ inputs.node-version }}
+      - name: Run Node smoke command
+        working-directory: ${{ inputs.working-directory }}
+        shell: bash
+        run: ${{ inputs.test-command }}

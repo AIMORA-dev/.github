@@ -3,10 +3,8 @@
 Thank you for helping improve AIMORA. Start by identifying the repository that owns the change:
 
 - engine APIs and open models: `AIMORA.jl`;
-- examples and benchmark inputs: `AIMORACases.jl`;
-- equipment data and study facets: `AIMORACatalogs.jl`;
-- public documentation: `AIMORADocs`;
-- historical reference wrapper or portability: `BPAEMTPReference.jl`.
+- examples, catalogues, public references, report templates, documentation, and teaching material: `AIMORAResources`;
+- project, format, layout, service, visuals, reporting, and symbols: `AIMORAPlatform`.
 
 Use Discussions for design questions or proposals that cross repository boundaries. Use an issue in the owning repository for reproducible defects.
 

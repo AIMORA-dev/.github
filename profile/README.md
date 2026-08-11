@@ -7,10 +7,9 @@ software. The project combines typed study interfaces, reusable cases,
 study-aware equipment catalogs, documented scientific models, and reproducible
 reference tooling while keeping every product independently versioned.
 
-[Documentation](https://aimora-dev.github.io/AIMORADocs/) ·
+[Documentation](https://aimora-dev.github.io/AIMORAResources/) ·
 [Engine](https://github.com/AIMORA-dev/AIMORA.jl) ·
-[Examples](https://github.com/AIMORA-dev/AIMORACases.jl) ·
-[Catalogs](https://github.com/AIMORA-dev/AIMORACatalogs.jl) ·
+[Resources](https://github.com/AIMORA-dev/AIMORAResources) ·
 [Discussions](https://github.com/AIMORA-dev/AIMORA.jl/discussions)
 
 ## Start with AIMORA.jl
@@ -51,10 +50,9 @@ may exist before their numerical studies are declared implemented.
 | Repository | Purpose |
 | --- | --- |
 | [AIMORA.jl](https://github.com/AIMORA-dev/AIMORA.jl) | Julia engine API, open models, study contracts, and reporting |
-| [AIMORACases.jl](https://github.com/AIMORA-dev/AIMORACases.jl) | Versioned examples and reusable study cases |
-| [AIMORACatalogs.jl](https://github.com/AIMORA-dev/AIMORACatalogs.jl) | Open equipment data with common and study-specific facets |
-| [AIMORADocs](https://github.com/AIMORA-dev/AIMORADocs) | Unified Documenter source and GitHub Pages site |
-| [BPAEMTPReference.jl](https://github.com/AIMORA-dev/BPAEMTPReference.jl) | Historical compiled reference and Julia wrapper |
+| [AIMORAPlatform](https://github.com/AIMORA-dev/AIMORAPlatform) | Project, format, layout, service, visuals, reporting, and symbols |
+| [AIMORAResources](https://github.com/AIMORA-dev/AIMORAResources) | Cases, catalogues, public references, report templates, documentation, teaching, and provenance |
+| [AIMORAOpenWorkspace](https://github.com/AIMORA-dev/AIMORAOpenWorkspace) | Exact four-repository public contributor launcher |
 
 ## Open engineering, explicit boundaries
 
