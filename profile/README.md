@@ -4,7 +4,7 @@
 
 AIMORA is a **power system simulation platform** for electromagnetic transient studies. Engineers use network models, equipment data and operating sequences to investigate switching events, surge propagation and the response of electrical equipment.
 
-[Platform overview](https://aimora-dev.github.io/) · [Documentation](https://aimora-dev.github.io/AIMORAResources/) · [Getting started](https://aimora-dev.github.io/AIMORAResources/getting-started/) · [Licensing](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md)
+[Platform overview](https://aimora-dev.github.io/) · [Documentation](https://aimora-dev.github.io/AIMORAResources/) · [Examples](https://aimora-dev.github.io/AIMORAResources/example-catalog/) · [Case library](https://aimora-dev.github.io/AIMORAResources/generated/case-library/) · [Getting started](https://aimora-dev.github.io/AIMORAResources/getting-started/) · [Licensing](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md)
 
 ## Applications
 
@@ -16,9 +16,19 @@ AIMORA is a **power system simulation platform** for electromagnetic transient s
 | [Switching and protection](https://aimora-dev.github.io/AIMORAResources/emt-protection-breaker/) | Trace relay logic and breaker operation through an event sequence. |
 | [Surges and insulation](https://aimora-dev.github.io/AIMORAResources/surge-insulation-platform/) | Examine travelling waves and voltage stress across equipment terminals. |
 
-[Study availability](https://aimora-dev.github.io/AIMORAResources/study-reference/) · [Equipment models](https://aimora-dev.github.io/AIMORAResources/model-reference/) · [Results and reporting](https://aimora-dev.github.io/AIMORAResources/results-and-reporting/)
+[Study availability](https://aimora-dev.github.io/AIMORAResources/generated/availability/) · [Equipment models](https://aimora-dev.github.io/AIMORAResources/model-reference/) · [Results and reporting](https://aimora-dev.github.io/AIMORAResources/results-and-reporting/)
 
 ## Inside the platform
+
+```mermaid
+flowchart LR
+    A["Network and equipment data"] --> B["Study setup"]
+    C["Event schedule"] --> B
+    B --> D["Calculation"]
+    D --> E["Waveforms and reports"]
+```
+
+[Platform architecture](https://aimora-dev.github.io/AIMORAResources/architecture-reference/)
 
 | Repository | What you will find |
 | --- | --- |
