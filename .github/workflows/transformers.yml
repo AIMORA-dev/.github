@@ -1,0 +1,35 @@
+name: Transformer parameter examples
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: profile
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: AIMORA-dev/AIMORA.jl
+          ref: 0f07e36b57f20a8eb5ae110a2c427380ad755c7d
+          path: AIMORA.jl
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: AIMORA-dev/AIMORAResources
+          ref: f004f9376be2ce1535ce08f109f6118e5bb05a5e
+          path: AIMORAResources
+          persist-credentials: false
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: '1.10'
+      - run: julia --project=AIMORA.jl -e 'using Pkg; Pkg.instantiate(); using AIMORA; @assert !AIMORA.solver_available()'
+      - run: python3 profile/examples/transformers.py
+      - run: cat results/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: transformer-results
+          path: results
