@@ -1,68 +1,61 @@
 # AIMORA
 
-### Analytical Integration for Multiphase Overvoltage and Response Analysis
+![AIMORA — Electromagnetic transients in Julia](https://raw.githubusercontent.com/AIMORA-dev/.github/main/profile/aimora.svg)
 
-AIMORA is a Julia-native foundation for power-system research and engineering
-software. The project combines typed study interfaces, reusable cases,
-study-aware equipment catalogs, documented scientific models, and reproducible
-reference tooling while keeping every product independently versioned.
+[**Read the manual**](https://aimora-dev.github.io/AIMORAResources/) · [Explore cases](https://github.com/AIMORA-dev/AIMORAResources/tree/main/AIMORACases/examples) · [Compare reference models](https://github.com/AIMORA-dev/AIMORAResources/tree/main/AIMORAReferenceModels/src) · [Discussions](https://github.com/AIMORA-dev/AIMORA.jl/discussions)
 
-[Documentation](https://aimora-dev.github.io/AIMORAResources/) ·
-[Engine](https://github.com/AIMORA-dev/AIMORA.jl) ·
-[Resources](https://github.com/AIMORA-dev/AIMORAResources) ·
-[Discussions](https://github.com/AIMORA-dev/AIMORA.jl/discussions)
+AIMORA is a Julia platform for studying power systems. Explore how an inverter responds to a change in power demand, inspect electromagnetic transient (EMT) cases, or compare models with independent calculations.
 
-## Start with AIMORA.jl
+## Start with a grid-following inverter
+
+The public Julia package includes an average-value inverter model. At 50 ms, the active power reference rises from 0.45 to 0.85 per unit. The reactive power reference stays at 0.10 per unit.
+
+![Input settings for the public inverter example. Active power steps at 50 ms and reactive power remains constant.](https://raw.githubusercontent.com/AIMORA-dev/.github/main/profile/inverter.svg)
+
+<details>
+<summary><strong>Try the 150 ms example in Julia</strong> · No private solver required</summary>
 
 ```julia
 using Pkg
 Pkg.add(url = "https://github.com/AIMORA-dev/AIMORA.jl")
 
 using AIMORA
-AIMORA.solver_status()
+samples = AIMORA.Inverter.simulate_inverter()
+AIMORA.Inverter.inverter_summary(samples)
 ```
 
-The public package loads on its own and provides the project, scenario, study,
-result, validation, asset-table, reporting, and open-model interfaces.
-Separately licensed numerical capabilities are distributed independently and
-are never embedded in a public clone.
+Compare the final active and reactive power with the input references above. The model represents average behavior and excludes switching ripple.
 
-## What is available
+[View the model and its assumptions](https://github.com/AIMORA-dev/AIMORA.jl/blob/main/src/models/inverter.jl)
 
-- Julia-native electromagnetic-transient execution for the accepted AIMORA
-  production target set
-- Typed, unit-conscious engineering data and study contracts
-- Overhead and cable line-constants capabilities in the full engine
-- Public EMT examples, benchmark inputs, and an open inverter model
-- Study-aware equipment catalogs with separate parameter facets for each study
-- Optional CUDA fixed-admittance batching when a compatible device is present
-- A compiled BPA EMTP reference package kept outside the production loop
+</details>
 
-CPU is the portable baseline. Backend-neutral AMD, Intel, and other GPU support
-is a roadmap requirement, not a current compatibility claim.
+## Choose a starting point
 
-Power flow, short circuit, protection, arc flash, dynamics, optimization, and
-the graphical application are planned product lanes. Their public interfaces
-may exist before their numerical studies are declared implemented.
-
-## Public repositories
-
-| Repository | Purpose |
+| I want to… | Start here |
 | --- | --- |
-| [AIMORA.jl](https://github.com/AIMORA-dev/AIMORA.jl) | Julia engine API, open models, study contracts, and reporting |
-| [AIMORAPlatform](https://github.com/AIMORA-dev/AIMORAPlatform) | Project, format, layout, service, visuals, reporting, and symbols |
-| [AIMORAResources](https://github.com/AIMORA-dev/AIMORAResources) | Cases, catalogues, public references, report templates, documentation, teaching, and provenance |
-| [AIMORAOpenWorkspace](https://github.com/AIMORA-dev/AIMORAOpenWorkspace) | Exact four-repository public contributor launcher |
+| Explore the Julia API and public models | [AIMORA.jl](https://github.com/AIMORA-dev/AIMORA.jl) |
+| Find example networks, equipment data and independent checks | [AIMORAResources](https://github.com/AIMORA-dev/AIMORAResources) |
+| Work with project files, diagrams and reports | [AIMORAPlatform](https://github.com/AIMORA-dev/AIMORAPlatform) |
+| Inspect the client protocol | [AIMORAStudio](https://github.com/AIMORA-dev/AIMORAStudio) |
+| Set up the public repositories together | [AIMORAOpenWorkspace](https://github.com/AIMORA-dev/AIMORAOpenWorkspace) |
 
-## Open engineering, explicit boundaries
+Check each [case entry](https://github.com/AIMORA-dev/AIMORAResources/blob/main/AIMORACases/examples/catalog.toml) for solver requirements. Some public cases provide inputs for studies that require the private solver.
 
-Public AIMORA code is MIT-licensed unless a repository states otherwise.
-Historical source retains its original notices. Catalog data must record
-provenance and redistribution rights; included generic assets do not imply
-manufacturer certification.
+## Private solver access
 
-For questions, research ideas, study requests, and community proposals, use
-[AIMORA Discussions](https://github.com/AIMORA-dev/AIMORA.jl/discussions).
-For a reproducible defect, open an issue in the repository that owns the
-behavior. Please report security concerns privately as described in the
-organization security policy.
+The production solver source stays private. We plan to deliver the compiled Windows DLL directly to licensed users. There will be no public solver download.
+
+| Use | Access |
+| --- | --- |
+| **Noncommercial research** | Free after you [notify us](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20research%20notification). Please include your name, affiliation if applicable, and a short description of the study. |
+| **Industry** | A paid license is required. [Contact us for terms](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20industry%20license). |
+
+For joint academic and industry projects, [describe the intended use](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20joint%20project) so we can clarify the applicable terms.
+
+These access arrangements cover the private solver only. Public packages, datasets and third-party materials retain their own licenses and notices.
+
+---
+
+**AIMORA** · Analytical Integration for Multiphase Overvoltage and Response Analysis
+[Community support](https://github.com/AIMORA-dev/.github/blob/main/SUPPORT.md) · [Report a security concern privately](https://github.com/AIMORA-dev/.github/blob/main/SECURITY.md)

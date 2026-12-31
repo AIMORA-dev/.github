@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="284" viewBox="0 0 1000 284" role="img" aria-labelledby="title detail">
+<title id="title">Inverter reference inputs over 150 milliseconds</title>
+<desc id="detail">The active power reference steps from 0.45 to 0.85 per unit at 50 milliseconds. Reactive power stays at 0.10 per unit. These are input settings.</desc>
+<rect width="1000" height="284" rx="14" fill="#0c2032"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" font-size="20" fill="#bcd1dd">
+<text x="32" y="38" fill="#fff" font-weight="600">Reference inputs (pu)</text>
+<path d="M473 30h32" stroke="#57ebcc" stroke-width="4"/><text x="518" y="37">Active power</text>
+<path d="M712 30h32" stroke="#ffba72" stroke-width="4" stroke-dasharray="8 4"/><text x="757" y="37">Reactive power</text>
+<path d="M94 61V221H934M374 61V221M654 61V221M934 61V221M94 85H934M94 149H934M94 205H934" stroke="#304758" fill="none"/>
+<g text-anchor="end"><text x="78" y="92">0.85</text><text x="78" y="156">0.45</text><text x="78" y="212">0.10</text></g>
+<path d="M94 149H374V85H934" fill="none" stroke="#57ebcc" stroke-width="4"/>
+<path d="M94 205H934" stroke="#ffba72" stroke-width="4" stroke-dasharray="12 5"/>
+<circle cx="374" cy="85" r="6" fill="#57ebcc"/>
+<g text-anchor="middle"><text x="94" y="254">0</text><text x="374" y="254">50</text><text x="654" y="254">100</text><text x="934" y="254">150 ms</text></g>
+</g></svg>

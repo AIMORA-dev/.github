@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 338" width="1200" height="338" role="img" aria-labelledby="name desc">
+<title id="name">AIMORA | Power system simulation in Julia</title>
+<desc id="desc">An illustration of a transmission corridor with a three-phase waveform.</desc>
+<defs>
+ <linearGradient id="sky" x2="1" y2=".25"><stop stop-color="#081929"/><stop offset="1" stop-color="#10384a"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#90d5d9" stroke-opacity=".13"/></pattern>
+ <linearGradient id="fade"><stop stop-color="#081929"/><stop offset=".45" stop-color="#081929" stop-opacity=".85"/><stop offset=".68" stop-color="#081929" stop-opacity="0"/></linearGradient>
+ <g id="tower" stroke-linejoin="round" fill="none" stroke="currentColor">
+  <path stroke-width="3" d="M-59 320L-18 159L-14 40L0 0L14 40L18 159L59 320M-37 320L-18 246H18L37 320M-18 159H18M-14 40H14"/>
+  <path stroke-width="2" d="M-14 40L15 79L-17 119L18 159L-28 199L39 243L-18 246M14 40L-15 79L17 119L-18 159L28 199L-39 243L18 246M-39 243L-28 280L-59 320M39 243L28 280L59 320M-49 280L-37 320M49 280L37 320"/>
+  <path stroke-width="2.5" d="M-14 40L-70 66H70L14 40M-16 82L-84 109H84L16 82M-18 126L-98 153H98L18 126"/>
+  <path stroke-width="1.5" d="M-54 59L-42 66L-32 49L-20 66M54 59L42 66L32 49L20 66M-65 102L-50 109L-35 90L-20 109M65 102L50 109L35 90L20 109M-72 144L-55 153L-35 132L-20 153M72 144L55 153L35 132L20 153"/>
+  <path stroke-width="5" stroke-dasharray="2 1" d="M-70 66v15M70 66v15M-84 109v15M84 109v15M-98 153v15M98 153v15"/>
+ </g>
+ <path id="phase" d="M0 0C40 -102 80 -102 120 0S200 102 240 0S320 -102 360 0S440 102 480 0S560 -102 600 0S680 102 720 0S800 -102 840 0"/>
+</defs>
+<path fill="url(#sky)" d="M0 0H1200V338H0Z"/><path fill="url(#grid)" d="M0 0H1200V338H0Z"/>
+<circle cx="990" cy="170" r="141" fill="#85e0d9" fill-opacity=".045" stroke="#89c4c7" stroke-opacity=".23"/>
+<use href="#tower" transform="translate(735 165) scale(.58)" color="#457585"/>
+<g fill="none" stroke="#719dac" stroke-width="1.6">
+<path d="M430 151Q586 257 694 212Q810 234 920 111Q1072 180 1210 27M430 179Q564 282 686 237Q790 267 906 154Q1090 212 1210 83M430 211Q569 309 678 262Q801 294 892 198Q1061 265 1210 147"/>
+<path d="M1060 111Q1140 143 1220 78M1074 154Q1144 183 1220 136M1088 198Q1150 218 1220 189"/>
+</g>
+<use href="#tower" transform="translate(990 30)" color="#a6c8ce"/>
+<g stroke-width="3.5" fill="none">
+<use href="#phase" x="465" y="215" stroke="#64a5ff"/>
+<use href="#phase" x="545" y="215" stroke="#fbb66e"/>
+<use href="#phase" x="625" y="215" stroke="#54eed3"/>
+</g>
+<path fill="url(#fade)" d="M0 0H1200V338H0Z"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="58" y="76" font-size="18" letter-spacing="3.6" font-weight="600" fill="#65e6cf">POWER SYSTEM ENGINEERING</text>
+<text x="52" y="193" font-size="119" font-weight="700" letter-spacing="4" fill="#f3f8fc">AIMORA</text>
+<text x="58" y="254" font-size="32" fill="#d0e3ed">Electromagnetic transients in Julia</text>
+</g></svg>
