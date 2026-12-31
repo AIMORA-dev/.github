@@ -17,12 +17,15 @@ jobs:
           ref: 5c4c791d6bc0278a43962ff109e6b8f85cad67f0
           path: cases
           persist-credentials: false
-          sparse-checkout: AIMORACases/examples/emt
+          sparse-checkout: AIMORACases/examples
       - run: python3 profile/examples/check_traces.py cases/AIMORACases/examples/emt > comparisons.md
+      - run: python3 profile/examples/network_checks.py cases/AIMORACases/examples > network.md
       - if: always()
-        run: cat comparisons.md >> "$GITHUB_STEP_SUMMARY"
+        run: cat comparisons.md network.md >> "$GITHUB_STEP_SUMMARY"
       - if: always()
         uses: actions/upload-artifact@v4
         with:
           name: comparisons
-          path: comparisons.md
+          path: |
+            comparisons.md
+            network.md
