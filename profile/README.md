@@ -6,6 +6,10 @@ AIMORA is a **power system simulation platform** for electromagnetic transient s
 
 [Platform overview](https://aimora-dev.github.io/) · [Documentation](https://aimora-dev.github.io/AIMORAResources/) · [Examples](https://aimora-dev.github.io/AIMORAResources/example-catalog/) · [Case library](https://aimora-dev.github.io/AIMORAResources/generated/case-library/) · [Getting started](https://aimora-dev.github.io/AIMORAResources/getting-started/) · [Licensing](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md)
 
+## Capacitor bank switching
+
+Which breaker pole sees the highest voltage after disconnection? In [Case 0007](https://aimora-dev.github.io/AIMORAResources/generated/breaker-voltage/), pole C reaches **2.515 pu at 44.45 ms**. Inspect the archived waveforms and calculate the peak on each pole from the [sample data](https://aimora-dev.github.io/AIMORAResources/generated/classic_case0007_capacitor_bank_recovery_voltage_timeseries.csv).
+
 ## Applications
 
 | Area | Engineering tasks |
