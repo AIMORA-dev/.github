@@ -4,7 +4,7 @@
 
 AIMORA is a **power system simulation platform** for studying how electrical networks respond to switching, faults and changes in converter controls. Engineers can define a network, vary the operating conditions and compare voltage, current and power waveforms across cases.
 
-[Engineering manual](https://aimora-dev.github.io/AIMORAResources/) · [First simulation](https://aimora-dev.github.io/AIMORAResources/getting-started/) · [Case gallery](https://github.com/AIMORA-dev/AIMORAResources/blob/main/GALLERY.md) · [Access and licensing](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md)
+[Website](https://aimora-dev.github.io/) · [Engineering manual](https://aimora-dev.github.io/AIMORAResources/) · [First simulation](https://aimora-dev.github.io/AIMORAResources/getting-started/) · [Case gallery](https://github.com/AIMORA-dev/AIMORAResources/blob/main/GALLERY.md) · [Access and licensing](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md)
 
 ## How does a grid-following inverter respond to a power step?
 
@@ -43,7 +43,7 @@ The 150 ms record contains 7,501 samples at 20 µs intervals. Compare columns `p
 | What voltage appears across a breaker after interruption? | [Capacitor bank recovery voltage](https://github.com/AIMORA-dev/AIMORAResources/tree/main/AIMORACases/examples/classic_emtp/case0007_capacitor_bank_recovery_voltage) |
 | How does a surge propagate through a tower and its connected lines? | [Lightning impulse](https://github.com/AIMORA-dev/AIMORAResources/tree/main/AIMORACases/examples/classic_emtp/case0012_lightning_tower_surge) |
 
-The public library includes input files, recorded outputs and reference calculations. Repeating a network simulation may require the production solver. Check the [study guide](https://aimora-dev.github.io/AIMORAResources/study-reference/) for supported models, assumptions and limits.
+The [five archived waveform checks](https://github.com/AIMORA-dev/.github/blob/main/examples/comparisons.md) compare recorded voltages with circuit equations. The public library includes input files, recorded outputs and reference calculations. Repeating a network simulation may require the production solver. Check the [study guide](https://aimora-dev.github.io/AIMORAResources/study-reference/) for supported models, assumptions and limits.
 
 ## Inside the platform
 
@@ -55,12 +55,16 @@ The public library includes input files, recorded outputs and reference calculat
 | [AIMORAStudio](https://github.com/AIMORA-dev/AIMORAStudio) | Message format for client applications |
 | [AIMORAOpenWorkspace](https://github.com/AIMORA-dev/AIMORAOpenWorkspace) | A pinned set of public repositories for contributors |
 
-## Access and collaboration
+## About AIMORA
 
-Production access is **free for noncommercial research after [notification](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20research%20notification)**. Industry use requires a [paid agreement](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20industry%20license). Public software and data retain their own [license terms](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md).
+AIMORA was launched by [Ahmed Elkholy](https://github.com/ahmelkholy) and [Mohamed Numira](https://github.com/MohamedNumair). [Follow AIMORA on LinkedIn](https://www.linkedin.com/company/aimora-dev/)
 
-AIMORA was launched by [Ahmed Elkholy](mailto:ahmed_elkholy@f-eng.tanta.edu.eg) and Mohamed Numira. [Follow AIMORA on LinkedIn](https://www.linkedin.com/company/aimora-dev/)
+[Roadmap](https://github.com/AIMORA-dev/.github/blob/main/ROADMAP.md) · [First contributions](https://github.com/AIMORA-dev/AIMORAResources/labels/good%20first%20issue) · [Release notes and compatibility](https://github.com/AIMORA-dev/.github/blob/main/CHANGELOG.md) · [Citation](https://github.com/AIMORA-dev/.github/blob/main/CITATION.cff)
+
+## Contact us
+
+Email [ahmed_elkholy@f-eng.tanta.edu.eg](mailto:ahmed_elkholy@f-eng.tanta.edu.eg) for research access, industry licensing or collaboration.
+
+Production access is free for noncommercial research after notification. Industry use requires a paid agreement. See the [access guide](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md) for what to include and the license terms for each public component.
 
 [Discuss a study](https://github.com/AIMORA-dev/AIMORA.jl/discussions) · [Contribute a case](https://github.com/AIMORA-dev/AIMORAResources/blob/main/CONTRIBUTING.md) · [Report a security concern](https://github.com/AIMORA-dev/.github/blob/main/SECURITY.md)
-
-[Roadmap and independent review](https://github.com/AIMORA-dev/.github/blob/main/ROADMAP.md) · [Citation metadata](https://github.com/AIMORA-dev/.github/blob/main/CITATION.cff)

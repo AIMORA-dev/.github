@@ -23,6 +23,7 @@ The files linked below govern use and redistribution. Research notification appl
 | Project, service, diagram and reporting packages | [Platform licenses by path](https://github.com/AIMORA-dev/AIMORAPlatform/blob/main/licensing.toml) |
 | Client protocol | [Studio license](https://github.com/AIMORA-dev/AIMORAStudio/blob/main/LICENSE) |
 | Workspace launcher | [Workspace license](https://github.com/AIMORA-dev/AIMORAOpenWorkspace/blob/main/LICENSE) |
+| [Platform website](https://aimora-dev.github.io/) | [Website license](https://github.com/AIMORA-dev/aimora-dev.github.io/blob/main/LICENSE) |
 | Community material | [Community license](LICENSE) |
 
 AIMORA-authored public software generally uses PolyForm Noncommercial 1.0.0. Check the specific file or package before reuse. Third-party notices and data permissions remain in effect. For contributions, read the destination repository’s contribution terms before submitting a patch.
