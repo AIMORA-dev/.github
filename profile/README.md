@@ -2,48 +2,21 @@
 
 ![AIMORA · Power system simulation](https://raw.githubusercontent.com/AIMORA-dev/.github/main/profile/waveform.png)
 
-AIMORA is a **power system simulation platform** for studying how electrical networks respond to switching, faults and changes in converter controls. Engineers can define a network, vary the operating conditions and compare voltage, current and power waveforms across cases.
+AIMORA is a **power system simulation platform** for electromagnetic transient studies. Engineers use network models, equipment data and operating sequences to investigate switching events, surge propagation and the response of electrical equipment.
 
-[Website](https://aimora-dev.github.io/) · [Engineering manual](https://aimora-dev.github.io/AIMORAResources/) · [First simulation](https://aimora-dev.github.io/AIMORAResources/getting-started/) · [Case gallery](https://github.com/AIMORA-dev/AIMORAResources/blob/main/GALLERY.md) · [Access and licensing](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md)
+[Platform overview](https://aimora-dev.github.io/) · [Documentation](https://aimora-dev.github.io/AIMORAResources/) · [Getting started](https://aimora-dev.github.io/AIMORAResources/getting-started/) · [Licensing](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md)
 
-## How does a grid-following inverter respond to a power step?
+## Applications
 
-At 50 ms, the controller raises its active power setpoint from 0.45 to 0.85 pu. The simulated output peaks at **0.86531 pu at 51.30 ms** and settles toward the new setpoint. Reactive power stays at 0.10 pu.
-
-![Simulated active power and setpoint, with a second view showing the overshoot and decay on an expanded vertical scale.](https://raw.githubusercontent.com/AIMORA-dev/.github/main/profile/response.svg)
-
-[Watch the 11-second response](https://raw.githubusercontent.com/AIMORA-dev/.github/main/examples/inverter.mp4) · [Open the notebook](https://github.com/AIMORA-dev/.github/blob/main/examples/Inverter.ipynb) · [Check the numerical error](https://github.com/AIMORA-dev/AIMORA.jl/blob/main/VERIFICATION.md)
-
-*Selected samples from the [recorded waveform](https://github.com/AIMORA-dev/AIMORAResources/blob/5c4c791d6bc0278a43962ff109e6b8f85cad67f0/AIMORACases/examples/emt/inverter/outputs/inverter_timeseries.csv). The two panels use different scales. The model represents average converter behavior on a balanced grid and excludes switching ripple.*
-
-<details>
-<summary><strong>Reproduce the example with the public package</strong></summary>
-
-Run these commands in Julia 1.10 or later. No production license is needed for this example under the public package's noncommercial terms.
-
-```julia
-using Pkg
-Pkg.activate(; temp=true)
-Pkg.add(url="https://github.com/AIMORA-dev/AIMORA.jl", rev="4748c7fa8559fd1da5111065f556172cf211e33a")
-using AIMORA
-samples = AIMORA.Inverter.simulate_inverter()
-AIMORA.Inverter.write_inverter_csv(joinpath(pwd(), "inverter.csv"), samples)
-AIMORA.Inverter.inverter_summary(samples)
-```
-
-The 150 ms record contains 7,501 samples at 20 µs intervals. Compare columns `p_pu` and `p_ref_pu` against `time_s`. The [public verification run](https://github.com/AIMORA-dev/AIMORA.jl/actions/runs/52977365579) also compares five operating conditions with a closed-form solution at two time steps.
-
-</details>
-
-## Engineering studies
-
-| Engineering question | Study material |
+| Area | Engineering tasks |
 | --- | --- |
-| How high does the capacitor voltage rise during energization? | [Series RLC step](https://github.com/AIMORA-dev/AIMORAResources/tree/main/AIMORACases/examples/classic_emtp/case0001_series_rlc_step) |
-| What voltage appears across a breaker after interruption? | [Capacitor bank recovery voltage](https://github.com/AIMORA-dev/AIMORAResources/tree/main/AIMORACases/examples/classic_emtp/case0007_capacitor_bank_recovery_voltage) |
-| How does a surge propagate through a tower and its connected lines? | [Lightning impulse](https://github.com/AIMORA-dev/AIMORAResources/tree/main/AIMORACases/examples/classic_emtp/case0012_lightning_tower_surge) |
+| [Electromagnetic transients](https://aimora-dev.github.io/AIMORAResources/studies/) | Set initial conditions, schedule events and record instantaneous voltages and currents. |
+| [Lines and cables](https://aimora-dev.github.io/AIMORAResources/wideband-line-parameters/) | Determine electrical parameters from conductor geometry over a frequency range. |
+| [Transformers and reactors](https://aimora-dev.github.io/AIMORAResources/transformer-reactor-hierarchy/) | Represent winding connections, coupling and terminal behavior. |
+| [Switching and protection](https://aimora-dev.github.io/AIMORAResources/emt-protection-breaker/) | Trace relay logic and breaker operation through an event sequence. |
+| [Surges and insulation](https://aimora-dev.github.io/AIMORAResources/surge-insulation-platform/) | Examine travelling waves and voltage stress across equipment terminals. |
 
-The [five archived waveform checks](https://github.com/AIMORA-dev/.github/blob/main/examples/comparisons.md) compare recorded voltages with circuit equations. The public library includes input files, recorded outputs and reference calculations. Repeating a network simulation may require the production solver. Check the [study guide](https://aimora-dev.github.io/AIMORAResources/study-reference/) for supported models, assumptions and limits.
+[Study availability](https://aimora-dev.github.io/AIMORAResources/study-reference/) · [Equipment models](https://aimora-dev.github.io/AIMORAResources/model-reference/) · [Results and reporting](https://aimora-dev.github.io/AIMORAResources/results-and-reporting/)
 
 ## Inside the platform
 

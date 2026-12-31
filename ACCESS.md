@@ -1,6 +1,6 @@
 # AIMORA access and licensing
 
-Reading published case results and running a production study are different activities. Start with the [public inverter example](https://github.com/AIMORA-dev/AIMORA.jl#first-simulation) to explore the workflow.
+To plan a study, review [study availability](https://aimora-dev.github.io/AIMORAResources/study-reference/) and the [production requirements](https://aimora-dev.github.io/AIMORAResources/solver-reference/).
 
 ## Production studies
 
