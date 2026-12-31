@@ -63,7 +63,7 @@ AIMORA was launched by [Ahmed Elkholy](https://github.com/ahmelkholy) and [Moham
 
 ## Contact us
 
-Email [ahmed_elkholy@f-eng.tanta.edu.eg](mailto:ahmed_elkholy@f-eng.tanta.edu.eg) for research access, industry licensing or collaboration.
+Email [ahm_elkholy@outlook.com](mailto:ahm_elkholy@outlook.com) for research access, industry licensing or collaboration.
 
 Production access is free for noncommercial research after notification. Industry use requires a paid agreement. See the [access guide](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md) for what to include and the license terms for each public component.
 

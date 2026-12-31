@@ -6,9 +6,9 @@ Reading published case results and running a production study are different acti
 
 | Intended use | How to obtain access |
 | --- | --- |
-| Noncommercial research | Free after notification. [Email Ahmed Elkholy](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20research%20notification) with your name, institution if applicable, study topic and a statement of noncommercial use. Use an institutional address when available. |
-| Commercial work, consulting or internal industry studies | A paid agreement is required. [Request a quote](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20industry%20license) with the organization, intended use, number of engineers, sites and requested term. |
-| Sponsored or mixed academic and commercial work | [Describe the project](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20joint%20project) and who will use the deliverables so the owner can clarify the terms. |
+| Noncommercial research | Free after notification. [Email Ahmed Elkholy](mailto:ahm_elkholy@outlook.com?subject=AIMORA%20research%20notification) with your name, institution if applicable, study topic and a statement of noncommercial use. Use an institutional address when available. |
+| Commercial work, consulting or internal industry studies | A paid agreement is required. [Request a quote](mailto:ahm_elkholy@outlook.com?subject=AIMORA%20industry%20license) with the organization, intended use, number of engineers, sites and requested term. |
+| Sponsored or mixed academic and commercial work | [Describe the project](mailto:ahm_elkholy@outlook.com?subject=AIMORA%20joint%20project) and who will use the deliverables so the owner can clarify the terms. |
 
 The production solver remains private. Access instructions are provided directly. Keep contact details, confidential models and license information out of public issues.
 
@@ -34,8 +34,8 @@ Choose the closest description when requesting a quote. These categories help sc
 
 | Request | Include in your inquiry |
 | --- | --- |
-| [Professional](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20Professional%20inquiry) | One engineer. Describe the study, intended use and requested term. |
-| [Team](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20Team%20inquiry) | Several named engineers. Include the number of users and where they work. |
-| [Enterprise](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20Enterprise%20inquiry) | Organization-wide or multi-site use. Describe sites, deployment constraints and procurement requirements. |
+| [Professional](mailto:ahm_elkholy@outlook.com?subject=AIMORA%20Professional%20inquiry) | One engineer. Describe the study, intended use and requested term. |
+| [Team](mailto:ahm_elkholy@outlook.com?subject=AIMORA%20Team%20inquiry) | Several named engineers. Include the number of users and where they work. |
+| [Enterprise](mailto:ahm_elkholy@outlook.com?subject=AIMORA%20Enterprise%20inquiry) | Organization-wide or multi-site use. Describe sites, deployment constraints and procurement requirements. |
 
 For a pilot, include the engineering question and what you need to verify. Keep payment details and confidential network files out of the initial inquiry.
