@@ -4,8 +4,6 @@
 
 Report vulnerabilities through GitHub private vulnerability reporting in the
 affected repository when it is available. If that route is unavailable,
-contact the organization owner through the public contact shown on the
-[AIMORA-dev organization page](https://github.com/AIMORA-dev).
 
 Do not disclose credentials, proprietary source, private qualification
 evidence, personal data, or exploit details in a public issue or Discussion.

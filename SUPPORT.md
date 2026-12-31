@@ -1,5 +1,7 @@
 # Get help with AIMORA
 
+For licensing, account access or private questions, [send a message in AIMORA Center](https://aimora-access.ahmed-elkholy.workers.dev/contact). Sign in again to read replies.
+
 For questions about a model, include the engineering quantity you want to calculate and the study you selected. Use [engineering Q&A](https://github.com/AIMORA-dev/AIMORA.jl/discussions/categories/q-a) for help or [Ideas](https://github.com/AIMORA-dev/AIMORA.jl/discussions/categories/ideas) to propose a study.
 
 ## Report a problem
