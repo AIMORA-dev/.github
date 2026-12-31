@@ -27,3 +27,15 @@ The files linked below govern use and redistribution. Research notification appl
 | Community material | [Community license](LICENSE) |
 
 AIMORA-authored public software generally uses PolyForm Noncommercial 1.0.0. Check the specific file or package before reuse. Third-party notices and data permissions remain in effect. For contributions, read the destination repository’s contribution terms before submitting a patch.
+
+## Industry inquiries
+
+Choose the closest description when requesting a quote. These categories help scope the conversation. Price, installation rights, term and support are set out in the individual agreement.
+
+| Request | Include in your inquiry |
+| --- | --- |
+| [Professional](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20Professional%20inquiry) | One engineer. Describe the study, intended use and requested term. |
+| [Team](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20Team%20inquiry) | Several named engineers. Include the number of users and where they work. |
+| [Enterprise](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20Enterprise%20inquiry) | Organization-wide or multi-site use. Describe sites, deployment constraints and procurement requirements. |
+
+For a pilot, include the engineering question and what you need to verify. Keep payment details and confidential network files out of the initial inquiry.
