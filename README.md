@@ -19,6 +19,6 @@ This repository's AIMORA-authored content is distributed under the PolyForm Nonc
 
 ## Public teaching material
 
-[Inverter notebook](examples/Inverter.ipynb) · [Short demonstration](examples/inverter.mp4) · [LinkedIn company page](https://www.linkedin.com/company/aimora-dev/)
+[Explore capacitor bank switching](https://aimora-dev.github.io/switching/) · [Notebook](examples/Switching.ipynb) · [Watch the replay](https://aimora-dev.github.io/switching/switching.mp4) · [LinkedIn](https://www.linkedin.com/company/aimora-dev/)
 
-The [media workflow](.github/workflows/waveforms.yml) renders two kinds of material. The decorative banner layers phase-shifted traces from the balanced source example and changes their envelopes for the composition. It carries no quantitative meaning. The video plots actual recorded active power and its command from 49 to 60 ms in the public inverter study. Playback is slowed down. The axis shows simulation time.
+The [switching workflow](.github/workflows/switching.yml) checks the three recorded pole voltages against their terminal differences and runs the notebook. The 15-second replay shows 50 ms of archived samples. The separate [banner artwork](.github/workflows/waveforms.yml) is decorative.

@@ -8,7 +8,11 @@ AIMORA is a **power system simulation platform** for electromagnetic transient s
 
 ## Capacitor bank switching
 
-Which breaker pole sees the highest voltage after disconnection? In [Case 0007](https://aimora-dev.github.io/AIMORAResources/generated/breaker-voltage/), pole C reaches **2.515 pu at 44.45 ms**. Inspect the archived waveforms and calculate the peak on each pole from the [sample data](https://aimora-dev.github.io/AIMORAResources/generated/classic_case0007_capacitor_bank_recovery_voltage_timeseries.csv).
+[Explore the three breaker poles](https://aimora-dev.github.io/switching/). Select a pole to see its terminal voltages, then replay all 50 ms. In this archived study, pole C reaches **2.515 pu at 44.45 ms**.
+
+[![Recorded bus, bank and recovery voltages for pole C](https://aimora-dev.github.io/switching/pole-C.svg)](https://aimora-dev.github.io/switching/)
+
+[Change the recording window](https://github.com/AIMORA-dev/.github/blob/main/examples/Switching.ipynb) · [Work through the calculation](https://aimora-dev.github.io/AIMORAResources/generated/breaker-voltage/) · [Browse engineering records](https://aimora-dev.github.io/AIMORAResources/benchmark-guide/)
 
 ## Applications
 
