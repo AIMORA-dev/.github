@@ -1,0 +1,35 @@
+name: Archived switching study
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: profile
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: AIMORA-dev/AIMORAResources
+          ref: 5c4c791d6bc0278a43962ff109e6b8f85cad67f0
+          path: cases
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.2.6 matplotlib==3.10.3 pillow==11.2.1 imageio-ffmpeg==0.6.0
+      - run: python profile/examples/switching.py cases/AIMORACases/examples/classic_emtp/case0007_capacitor_bank_recovery_voltage/outputs/*timeseries.csv output
+      - name: Run the downloadable teaching notebook
+        run: |
+          jq -er '.cells[] | select(.cell_type=="code") | .source | join("")' profile/examples/Switching.ipynb > "$RUNNER_TEMP/study.py"
+          MPLBACKEND=Agg python "$RUNNER_TEMP/study.py" | tee results.txt
+          grep -F "2.51504 pu at 44.45 ms" results.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: switching-study
+          path: output/
+          retention-days: 7
