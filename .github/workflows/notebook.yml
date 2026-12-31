@@ -1,0 +1,20 @@
+name: Public notebook
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  notebook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: '1.10'
+      - name: Execute the public notebook cells in order
+        run: |
+          jq -er '.cells[] | select(.cell_type=="code") | .source | join("")' examples/Inverter.ipynb > "$RUNNER_TEMP/workshop.jl"
+          julia --startup-file=no "$RUNNER_TEMP/workshop.jl"

@@ -1,6 +1,6 @@
 # AIMORA
 
-![AIMORA power system simulation platform. A 1 MVA inverter connects to a 4.16 kV grid through a series filter.](https://raw.githubusercontent.com/AIMORA-dev/.github/main/profile/platform.svg)
+![AIMORA · Power system simulation](https://raw.githubusercontent.com/AIMORA-dev/.github/main/profile/waveform.png)
 
 AIMORA is a **power system simulation platform** for studying how electrical networks respond to switching, faults and changes in converter controls. Engineers can define a network, vary the operating conditions and compare voltage, current and power waveforms across cases.
 
@@ -11,6 +11,8 @@ AIMORA is a **power system simulation platform** for studying how electrical net
 At 50 ms, the controller raises its active power setpoint from 0.45 to 0.85 pu. The simulated output peaks at **0.86531 pu at 51.30 ms** and settles toward the new setpoint. Reactive power stays at 0.10 pu.
 
 ![Simulated active power and setpoint, with a second view showing the overshoot and decay on an expanded vertical scale.](https://raw.githubusercontent.com/AIMORA-dev/.github/main/profile/response.svg)
+
+[Watch the 11-second response](https://raw.githubusercontent.com/AIMORA-dev/.github/main/examples/inverter.mp4) · [Open the notebook](https://github.com/AIMORA-dev/.github/blob/main/examples/Inverter.ipynb) · [Check the numerical error](https://github.com/AIMORA-dev/AIMORA.jl/blob/main/VERIFICATION.md)
 
 *Selected samples from the [recorded waveform](https://github.com/AIMORA-dev/AIMORAResources/blob/5c4c791d6bc0278a43962ff109e6b8f85cad67f0/AIMORACases/examples/emt/inverter/outputs/inverter_timeseries.csv). The two panels use different scales. The model represents average converter behavior on a balanced grid and excludes switching ripple.*
 
@@ -57,7 +59,8 @@ The public library includes input files, recorded outputs and reference calculat
 
 Production access is **free for noncommercial research after [notification](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20research%20notification)**. Industry use requires a [paid agreement](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20industry%20license). Public software and data retain their own [license terms](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md).
 
-Lead developer and maintainer · [Ahmed Elkholy](mailto:ahmed_elkholy@f-eng.tanta.edu.eg)
+AIMORA was launched by [Ahmed Elkholy](mailto:ahmed_elkholy@f-eng.tanta.edu.eg) and Mohamed Numira. [Follow AIMORA on LinkedIn](https://www.linkedin.com/company/aimora-dev/)
+
 [Discuss a study](https://github.com/AIMORA-dev/AIMORA.jl/discussions) · [Contribute a case](https://github.com/AIMORA-dev/AIMORAResources/blob/main/CONTRIBUTING.md) · [Report a security concern](https://github.com/AIMORA-dev/.github/blob/main/SECURITY.md)
 
 [Roadmap and independent review](https://github.com/AIMORA-dev/.github/blob/main/ROADMAP.md) · [Citation metadata](https://github.com/AIMORA-dev/.github/blob/main/CITATION.cff)
