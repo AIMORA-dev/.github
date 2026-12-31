@@ -13,7 +13,7 @@ The public Julia package includes an average-value inverter model. At 50 ms, the
 ![Input settings for the public inverter example. Active power steps at 50 ms and reactive power remains constant.](https://raw.githubusercontent.com/AIMORA-dev/.github/main/profile/inverter.svg)
 
 <details>
-<summary><strong>Try the 150 ms example in Julia</strong> · No private solver required</summary>
+<summary><strong>Try the 150 ms example in Julia</strong> · Included in the public package</summary>
 
 ```julia
 using Pkg
@@ -40,11 +40,11 @@ Compare the final active and reactive power with the input references above. The
 | Inspect the client protocol | [AIMORAStudio](https://github.com/AIMORA-dev/AIMORAStudio) |
 | Set up the public repositories together | [AIMORAOpenWorkspace](https://github.com/AIMORA-dev/AIMORAOpenWorkspace) |
 
-Check each [case entry](https://github.com/AIMORA-dev/AIMORAResources/blob/main/AIMORACases/examples/catalog.toml) for solver requirements. Some public cases provide inputs for studies that require the private solver.
+Check each [case entry](https://github.com/AIMORA-dev/AIMORAResources/blob/main/AIMORACases/examples/catalog.toml) for solver requirements. Some public cases provide inputs for studies that require a license.
 
-## Private solver access
+## Licensed studies
 
-The production solver source stays private. We plan to deliver the compiled Windows DLL directly to licensed users. There will be no public solver download.
+Contact us for access to production studies through the AIMORA interface. Solver source code remains private.
 
 | Use | Access |
 | --- | --- |
@@ -53,7 +53,7 @@ The production solver source stays private. We plan to deliver the compiled Wind
 
 For joint academic and industry projects, [describe the intended use](mailto:ahmed_elkholy@f-eng.tanta.edu.eg?subject=AIMORA%20joint%20project) so we can clarify the applicable terms.
 
-These access arrangements cover the private solver only. Public packages, datasets and third-party materials retain their own licenses and notices.
+These access arrangements cover the production solver only. Public packages, datasets and third-party materials retain their own licenses and notices.
 
 ---
 
