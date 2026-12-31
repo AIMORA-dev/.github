@@ -1,61 +1,66 @@
 # AIMORA
 
-![AIMORA · Power system simulation](https://raw.githubusercontent.com/AIMORA-dev/.github/main/profile/waveform.png)
+![AIMORA waveform cover](https://raw.githubusercontent.com/AIMORA-dev/.github/main/profile/waveform.png)
 
-AIMORA is a **power system simulation platform** for electromagnetic transient studies. Engineers use network models, equipment data and operating sequences to investigate switching events, surge propagation and the response of electrical equipment.
+AIMORA is a **power system simulation platform** for electromagnetic transient studies. Model electrical networks, schedule switching events and examine how voltages and currents change across equipment.
 
-[Platform overview](https://aimora-dev.github.io/) · [Documentation](https://aimora-dev.github.io/AIMORAResources/) · [Examples](https://aimora-dev.github.io/AIMORAResources/example-catalog/) · [Case library](https://aimora-dev.github.io/AIMORAResources/generated/case-library/) · [Getting started](https://aimora-dev.github.io/AIMORAResources/getting-started/) · [Licensing](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md)
+**[Explore a switching study](https://aimora-dev.github.io/switching/)** · [Documentation](https://aimora-dev.github.io/AIMORAResources/) · [Case library](https://aimora-dev.github.io/AIMORAResources/generated/case-library/) · [Access and licensing](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md)
 
 ## Capacitor bank switching
 
-[Explore the three breaker poles](https://aimora-dev.github.io/switching/). Select a pole to see its terminal voltages, then replay all 50 ms. In this archived study, pole C reaches **2.515 pu at 44.45 ms**.
+Which breaker pole sees the highest recovery voltage? In Case 0007, all three poles receive an opening command at 1 ms. The bank retains charge as the supply voltage swings. **Pole C reaches 2.515 pu at 44.45 ms.**
 
-[![Recorded bus, bank and recovery voltages for pole C](https://aimora-dev.github.io/switching/pole-C.svg)](https://aimora-dev.github.io/switching/)
+<p align="center">
+  <a href="https://aimora-dev.github.io/switching/"><img src="https://aimora-dev.github.io/AIMORAResources/generated/breaker-voltage.svg" width="610" alt="Archived simulation of voltages across poles A, B and C over 50 milliseconds. Pole C has the largest positive crest."></a>
+</p>
 
-[Change the recording window](https://github.com/AIMORA-dev/.github/blob/main/examples/Switching.ipynb) · [Work through the calculation](https://aimora-dev.github.io/AIMORAResources/generated/breaker-voltage/) · [Browse engineering records](https://aimora-dev.github.io/AIMORAResources/benchmark-guide/)
+[Replay the archived simulation](https://aimora-dev.github.io/switching/) in your browser, or [open the notebook](https://github.com/AIMORA-dev/.github/blob/main/examples/Switching.ipynb) to see how the recording window affects the peak you find.
 
-## Applications
+## Engineering studies
 
-| Area | Engineering tasks |
+| Study | Explore |
 | --- | --- |
-| [Electromagnetic transients](https://aimora-dev.github.io/AIMORAResources/studies/) | Set initial conditions, schedule events and record instantaneous voltages and currents. |
-| [Lines and cables](https://aimora-dev.github.io/AIMORAResources/wideband-line-parameters/) | Determine electrical parameters from conductor geometry over a frequency range. |
-| [Transformers and reactors](https://aimora-dev.github.io/AIMORAResources/transformer-reactor-hierarchy/) | Represent winding connections, coupling and terminal behavior. |
-| [Switching and protection](https://aimora-dev.github.io/AIMORAResources/emt-protection-breaker/) | Trace relay logic and breaker operation through an event sequence. |
-| [Surges and insulation](https://aimora-dev.github.io/AIMORAResources/surge-insulation-platform/) | Examine travelling waves and voltage stress across equipment terminals. |
+| [Surges and insulation](https://aimora-dev.github.io/AIMORAResources/generated/tower-surge/) | Find the voltage across a tower insulator during a lightning strike on a 230 kV line. |
+| [Lines and cables](https://aimora-dev.github.io/AIMORAResources/generated/cable-scan/) | Follow the change in cable impedance with frequency. |
+| [Switching transients](https://aimora-dev.github.io/AIMORAResources/generated/rlc-step/) | Change the resistance in a series RLC circuit and plot the capacitor voltage. |
+| [Transformers and reactors](https://aimora-dev.github.io/AIMORAResources/transformer-reactor-hierarchy/) | Choose a model using the available winding and terminal test data. |
+| [Protection](https://aimora-dev.github.io/AIMORAResources/emt-protection-breaker/) | Trace a trip signal from relay measurements to breaker operation. |
 
-[Study availability](https://aimora-dev.github.io/AIMORAResources/generated/availability/) · [Equipment models](https://aimora-dev.github.io/AIMORAResources/model-reference/) · [Results and reporting](https://aimora-dev.github.io/AIMORAResources/results-and-reporting/)
+[All worked examples](https://aimora-dev.github.io/AIMORAResources/example-catalog/) · [Study availability](https://aimora-dev.github.io/AIMORAResources/generated/availability/) · [Engineering records](https://aimora-dev.github.io/AIMORAResources/benchmark-guide/)
 
-## Inside the platform
+## Working with AIMORA
+
+[Set up a project](https://github.com/AIMORA-dev/AIMORA.jl#set-up-a-project) · [API reference](https://aimora-dev.github.io/AIMORAResources/api/) · [Discuss a study](https://github.com/AIMORA-dev/AIMORA.jl/discussions) · [First contributions](https://github.com/AIMORA-dev/AIMORAResources/labels/good%20first%20issue)
+
+<details>
+<summary><strong>Platform architecture and repositories</strong></summary>
 
 ```mermaid
 flowchart LR
-    A["Network and equipment data"] --> B["Study setup"]
+    A["Network model"] --> B["Study setup"]
     C["Event schedule"] --> B
     B --> D["Calculation"]
     D --> E["Waveforms and reports"]
 ```
 
-[Platform architecture](https://aimora-dev.github.io/AIMORAResources/architecture-reference/)
-
-| Repository | What you will find |
+| Repository | Purpose |
 | --- | --- |
-| [AIMORA.jl](https://github.com/AIMORA-dev/AIMORA.jl) | Study setup, equipment models, validation and results |
-| [AIMORAResources](https://github.com/AIMORA-dev/AIMORAResources) | Network cases, equipment data, independent calculations and documentation |
-| [AIMORAPlatform](https://github.com/AIMORA-dev/AIMORAPlatform) | Project files, network diagrams, service interfaces and reports |
-| [AIMORAStudio](https://github.com/AIMORA-dev/AIMORAStudio) | Message format for client applications |
-| [AIMORAOpenWorkspace](https://github.com/AIMORA-dev/AIMORAOpenWorkspace) | A pinned set of public repositories for contributors |
+| [AIMORAResources](https://github.com/AIMORA-dev/AIMORAResources) | Network cases, equipment catalogs, reference calculations and the manual |
+| [AIMORA.jl](https://github.com/AIMORA-dev/AIMORA.jl) | Network models, study configuration and results |
+| [AIMORAPlatform](https://github.com/AIMORA-dev/AIMORAPlatform) | Project files, network diagrams, data exchange and reports |
+| [AIMORAStudio](https://github.com/AIMORA-dev/AIMORAStudio) | Message definitions for client applications |
+| [AIMORAOpenWorkspace](https://github.com/AIMORA-dev/AIMORAOpenWorkspace) | Pinned component versions for contributors |
+| [Website](https://github.com/AIMORA-dev/aimora-dev.github.io) | Platform overview and interactive studies |
+| [Community](https://github.com/AIMORA-dev/.github) | Contribution guides, licensing and public example checks |
 
-## About AIMORA
+[Architecture reference](https://aimora-dev.github.io/AIMORAResources/architecture-reference/) · [Contribution guide](https://github.com/AIMORA-dev/.github/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/AIMORA-dev/.github/blob/main/SECURITY.md)
 
-AIMORA was launched by [Ahmed Elkholy](https://github.com/ahmelkholy) and [Mohamed Numira](https://github.com/MohamedNumair). [Follow AIMORA on LinkedIn](https://www.linkedin.com/company/aimora-dev/)
+</details>
 
-[Roadmap](https://github.com/AIMORA-dev/.github/blob/main/ROADMAP.md) · [First contributions](https://github.com/AIMORA-dev/AIMORAResources/labels/good%20first%20issue) · [Release notes and compatibility](https://github.com/AIMORA-dev/.github/blob/main/CHANGELOG.md) · [Citation](https://github.com/AIMORA-dev/.github/blob/main/CITATION.cff)
+[Roadmap](https://github.com/AIMORA-dev/.github/blob/main/ROADMAP.md) · [Release notes and compatibility](https://github.com/AIMORA-dev/.github/blob/main/CHANGELOG.md) · [Cite AIMORA](https://github.com/AIMORA-dev/.github/blob/main/CITATION.cff)
+
+AIMORA was launched by [Ahmed Elkholy](https://github.com/ahmelkholy) and [Mohamed Numira](https://github.com/MohamedNumair). [Website](https://aimora-dev.github.io/) · [LinkedIn](https://www.linkedin.com/company/aimora-dev/)
 
 ## Contact us
 
-Email [ahm_elkholy@outlook.com](mailto:ahm_elkholy@outlook.com) for research access, industry licensing or collaboration.
-
-Production access is free for noncommercial research after notification. Industry use requires a paid agreement. See the [access guide](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md) for what to include and the license terms for each public component.
-
-[Discuss a study](https://github.com/AIMORA-dev/AIMORA.jl/discussions) · [Contribute a case](https://github.com/AIMORA-dev/AIMORAResources/blob/main/CONTRIBUTING.md) · [Report a security concern](https://github.com/AIMORA-dev/.github/blob/main/SECURITY.md)
+Production access is free for noncommercial research after notification. Industry use requires a paid agreement. Email [ahm_elkholy@outlook.com](mailto:ahm_elkholy@outlook.com) for access, licensing or research collaboration.

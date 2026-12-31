@@ -1,12 +1,18 @@
 # Contributing to AIMORA
 
-Thank you for helping improve AIMORA. Start by identifying the repository that owns the change:
+Choose a repository by the part of AIMORA you want to improve.
 
-- engine APIs and open models: `AIMORA.jl`;
-- examples, catalogues, public references, report templates, documentation, and teaching material: `AIMORAResources`;
-- project, format, layout, service, visuals, reporting, and symbols: `AIMORAPlatform`.
+| Area | Repository |
+| --- | --- |
+| Network models, study setup and results | [AIMORA.jl](https://github.com/AIMORA-dev/AIMORA.jl) |
+| Cases, equipment catalogs, independent calculations and documentation | [AIMORAResources](https://github.com/AIMORA-dev/AIMORAResources) |
+| Project data, formats, diagrams and reporting | [AIMORAPlatform](https://github.com/AIMORA-dev/AIMORAPlatform) |
+| Client message definitions | [AIMORAStudio](https://github.com/AIMORA-dev/AIMORAStudio) |
+| Pinned contributor environment | [AIMORAOpenWorkspace](https://github.com/AIMORA-dev/AIMORAOpenWorkspace) |
+| Website and interactive examples | [Website](https://github.com/AIMORA-dev/aimora-dev.github.io) |
+| Organization profile and community guidance | [Community](https://github.com/AIMORA-dev/.github) |
 
-Use Discussions for design questions or proposals that cross repository boundaries. Use an issue in the owning repository for reproducible defects.
+Browse [first contributions](https://github.com/AIMORA-dev/AIMORAResources/labels/good%20first%20issue) or [discuss a study](https://github.com/AIMORA-dev/AIMORA.jl/discussions). Report reproducible defects in the repository that owns the affected component. Read its contribution terms before submitting changes.
 
 Before a pull request:
 
