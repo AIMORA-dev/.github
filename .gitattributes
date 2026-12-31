@@ -1,0 +1,2 @@
+# These public checks and renderers are maintained here.
+examples/*.py linguist-vendored=false linguist-detectable=true

@@ -11,7 +11,7 @@ AIMORA is a power system simulation platform. This repository maintains the publ
 | Submit documentation, a test or a model | [Contribution guide](CONTRIBUTING.md) |
 | Report a security issue privately | [Security policy](SECURITY.md) |
 
-Use the [platform website](https://aimora-dev.github.io/) for an overview of applications. The [documentation](https://aimora-dev.github.io/AIMORAResources/) covers study setup, equipment models and reporting.
+For engineering work, start with the [case library](https://aimora-dev.github.io/AIMORAResources/generated/case-library/) or [worked examples](https://aimora-dev.github.io/AIMORAResources/example-catalog/). For a specific software revision, check the [compatibility notes](CHANGELOG.md) and [citation file](CITATION.cff).
 
 ## Licence
 
