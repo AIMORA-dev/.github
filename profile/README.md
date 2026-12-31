@@ -63,4 +63,4 @@ AIMORA was launched by [Ahmed Elkholy](https://github.com/ahmelkholy) and [Moham
 
 ## Contact us
 
-Noncommercial research access is free with owner approval. Industry access requires confirmed payment. [View licensing terms](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md). Use [AIMORA Center](https://aimora-access.ahmelkholy.workers.dev/contact) for access, licensing or research collaboration.
+[Apply for a research license](https://aimora-access.ahmelkholy.workers.dev/research) with your university email. Approved noncommercial research is free. Industry access requires confirmed payment. [View licensing terms](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md). Use [AIMORA Center](https://aimora-access.ahmelkholy.workers.dev/contact) for access, licensing or research collaboration.

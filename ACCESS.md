@@ -6,13 +6,13 @@ To plan a study, review [study availability](https://aimora-dev.github.io/AIMORA
 
 | Intended use | How to obtain access |
 | --- | --- |
-| Noncommercial research | Free with owner approval. [Contact AIMORA](https://aimora-access.ahmelkholy.workers.dev/contact) with your name, institution if applicable, study topic and a statement of noncommercial use. |
+| Noncommercial research | Free with owner approval. [Apply with your university email](https://aimora-access.ahmelkholy.workers.dev/research). Choose manual review or verify a linked address through GitHub. |
 | Commercial work, consulting or internal industry studies | A paid agreement is required. [Request a quote](https://aimora-access.ahmelkholy.workers.dev/contact) with the organization, intended use, number of engineers, sites and requested term. |
 | Sponsored or mixed academic and commercial work | [Describe the project](https://aimora-access.ahmelkholy.workers.dev/contact) and who will use the deliverables so the owner can clarify the terms. |
 
 The production solver remains private. The owner approves each account for three months or one year. Industry approval requires confirmed payment. The term begins when you accept your written agreement. Renewals require a new approval.
 
-[AIMORA Center](https://aimora-access.ahmelkholy.workers.dev/) is in pilot testing. Sign in with GitHub to send a message or read replies. Only Windows activation requires a device code. Keep contact details, confidential models and license information out of public issues.
+[AIMORA Center](https://aimora-access.ahmelkholy.workers.dev/) is in pilot testing. Use GitHub or your research access key to read replies. Only Windows activation requires a device code. Keep contact details, confidential models and license information out of public issues.
 
 ## Public repositories
 
