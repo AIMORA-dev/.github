@@ -11,7 +11,7 @@ AIMORA is a power system simulation platform. This repository maintains the publ
 | Submit documentation, a test or a model | [Contribution guide](CONTRIBUTING.md) |
 | Report a security issue privately | [Security policy](SECURITY.md) |
 
-The profile diagrams show the [public inverter model](https://github.com/AIMORA-dev/AIMORA.jl/blob/4748c7fa8559fd1da5111065f556172cf211e33a/src/models/inverter.jl) and selected samples from the [archived power trace](https://github.com/AIMORA-dev/AIMORAResources/blob/5c4c791d6bc0278a43962ff109e6b8f85cad67f0/AIMORACases/examples/emt/inverter/outputs/inverter_timeseries.csv). Keep the units, axis ranges and revision links with the figures when updating them.
+Use the [platform website](https://aimora-dev.github.io/) for an overview of applications. The [documentation](https://aimora-dev.github.io/AIMORAResources/) covers study setup, equipment models and reporting.
 
 ## Licence
 
