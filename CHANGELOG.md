@@ -19,6 +19,7 @@ Use the [citation metadata](CITATION.cff) and identify the specific commits used
 | Task | Revisions and environment | Evidence |
 | --- | --- | --- |
 | Run the standalone inverter | Engine `4748c7f`, resources `5c4c791`, Julia 1.10.14 on Linux | [Five operating points and two step sizes](https://github.com/AIMORA-dev/AIMORA.jl/actions/runs/52977365579) |
+| Convert transformer parameters | Engine `0f07e36`, resources `f004f93`, Julia 1.10.14 on Linux | [Six exported matrices, timing and memory](examples/transformers.md) |
 | Inspect five saved EMT waveforms | Comparison code `d17ea25`, resources `5c4c791`, Python standard library | [Seven checks, limits and reproduction steps](examples/comparisons.md) |
 | Reproduce the contributor environment | Engine `8a5630e`, platform `06e3a39`, resources `90db83d`, Studio `7e6c0d2` | [Workspace instructions and exact pins](https://github.com/AIMORA-dev/AIMORAOpenWorkspace/tree/3aa8705#compatibility) |
 
