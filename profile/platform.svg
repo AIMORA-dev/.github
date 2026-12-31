@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="286" viewBox="0 0 1280 286" role="img" aria-labelledby="t d">
+<title id="t">AIMORA · Power system simulation platform</title>
+<desc id="d">Single-line diagram of a grid-following inverter with a seven kilovolt DC link and a series resistance and inductance connected to a 4.16 kilovolt grid.</desc>
+<rect width="1280" height="286" fill="#10273c"/>
+<g font-family="Helvetica Neue,Arial,sans-serif">
+<text x="54" y="146" font-size="108" font-weight="700" letter-spacing="3" fill="#fff">AIMORA</text>
+<text x="59" y="207" font-size="30" fill="#d2e3ed">Power system simulation platform</text>
+<path d="M583 48V238" stroke="#537084"/>
+<g fill="none" stroke="#f4f8fa" stroke-width="3" stroke-linejoin="round">
+<path d="M650 111V175M663 111V175M663 143H739M827 143H865V131H925V155H865V143M925 143H964
+a13 13 0 0 1 26 0a13 13 0 0 1 26 0a13 13 0 0 1 26 0a13 13 0 0 1 26 0H1145"/>
+<path d="M739 99H827V187H739ZM739 187L827 99M752 116H780M752 124H780M784 167q8 -16 16 0t16 0"/>
+<circle cx="1181" cy="143" r="36"/><path d="M1158 143q11.5 -27 23 0t23 0"/>
+<path d="M1100 113V173" stroke="#62d5c6" stroke-width="7"/>
+</g>
+<g text-anchor="middle" font-size="21" fill="#d2e3ed">
+<text x="657" y="81">DC link</text><text x="782" y="81">Inverter</text><text x="958" y="81">Series filter</text><text x="1181" y="81">Grid</text>
+<text x="657" y="227">7 kV</text><text x="782" y="227">1 MVA</text><text x="895" y="227">0.05 Ω</text><text x="1016" y="227">1.5 mH</text><text x="1172" y="227">4.16 kV · 60 Hz</text>
+</g></g></svg>

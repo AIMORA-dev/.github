@@ -1,13 +1,17 @@
-# AIMORA-dev community health
+# AIMORA community
 
-This public repository owns the AIMORA-dev organization profile and default community guidance.
+[Organization profile](profile/README.md) · [Engineering manual](https://aimora-dev.github.io/AIMORAResources/) · [Access and licensing](ACCESS.md)
 
-- `profile/README.md` is the public organization landing page.
-- `CONTRIBUTING.md` describes the common contribution route.
-- `SUPPORT.md` routes questions, bug reports, and security reports.
-- `SECURITY.md` defines responsible disclosure.
+AIMORA is a power system simulation platform. This repository maintains the public profile and shared guidance for contributors.
 
-Product source and documentation remain in their owning repositories.
+| I need to… | Where to go |
+| --- | --- |
+| Discuss a model or propose a study | [Engineering discussions](https://github.com/AIMORA-dev/AIMORA.jl/discussions) |
+| Report a reproducible problem | [Support guide](SUPPORT.md) |
+| Submit documentation, a test or a model | [Contribution guide](CONTRIBUTING.md) |
+| Report a security issue privately | [Security policy](SECURITY.md) |
+
+The profile diagrams show the [public inverter model](https://github.com/AIMORA-dev/AIMORA.jl/blob/4748c7fa8559fd1da5111065f556172cf211e33a/src/models/inverter.jl) and selected samples from the [archived power trace](https://github.com/AIMORA-dev/AIMORAResources/blob/5c4c791d6bc0278a43962ff109e6b8f85cad67f0/AIMORACases/examples/emt/inverter/outputs/inverter_timeseries.csv). Keep the units, axis ranges and revision links with the figures when updating them.
 
 ## Licence
 
