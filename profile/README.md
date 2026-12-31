@@ -30,7 +30,7 @@ Which breaker pole sees the highest recovery voltage? In Case 0007, all three po
 
 ## Working with AIMORA
 
-[Set up a project](https://github.com/AIMORA-dev/AIMORA.jl#set-up-a-project) · [API reference](https://aimora-dev.github.io/AIMORAResources/api/) · [Discuss a study](https://github.com/AIMORA-dev/AIMORA.jl/discussions) · [First contributions](https://github.com/AIMORA-dev/AIMORAResources/labels/good%20first%20issue)
+[Set up a project](https://github.com/AIMORA-dev/AIMORA.jl#set-up-a-project) · [API reference](https://aimora-dev.github.io/AIMORAResources/api/) · [Discuss a study](https://github.com/AIMORA-dev/AIMORA.jl/discussions) · [First contributions](https://github.com/AIMORA-dev/AIMORAResources/labels/good%20first%20issue) · [Get help](https://github.com/AIMORA-dev/.github/blob/main/SUPPORT.md)
 
 <details>
 <summary><strong>Platform architecture and repositories</strong></summary>

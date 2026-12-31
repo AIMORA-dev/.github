@@ -1,13 +1,26 @@
-# AIMORA support
+# Get help with AIMORA
 
-- Read the [AIMORA documentation](https://aimora-dev.github.io/AIMORAResources/)
-  for installation, APIs, examples, and current capability boundaries.
-- Use [AIMORA Discussions](https://github.com/AIMORA-dev/AIMORA.jl/discussions)
-  for questions, research ideas, study requests, and cross-repository design.
-- Open a GitHub issue in the repository that owns a reproducible bug. Include
-  Julia version, operating system, a minimal case, expected behavior, actual
-  behavior, and the complete non-sensitive error output.
-- Follow `SECURITY.md` for vulnerabilities or accidental exposure of private
-  information. Do not open a public issue for a security report.
+For questions about a model, include the engineering quantity you want to calculate and the study you selected. Use [engineering Q&A](https://github.com/AIMORA-dev/AIMORA.jl/discussions/categories/q-a) for help or [Ideas](https://github.com/AIMORA-dev/AIMORA.jl/discussions/categories/ideas) to propose a study.
 
-Public support does not grant access to separately licensed components.
+## Report a problem
+
+| Where you encountered it | Where to report it |
+| --- | --- |
+| Manual, case data, example script or recorded waveform | [Resources issues](https://github.com/AIMORA-dev/AIMORAResources/issues) |
+| Engineering API, package setup or model behavior | [Engineering API issues](https://github.com/AIMORA-dev/AIMORA.jl/issues) |
+| Client messages or protocol revision | [Studio issues](https://github.com/AIMORA-dev/AIMORAStudio/issues) |
+| Workspace setup or component revisions | [Workspace issues](https://github.com/AIMORA-dev/AIMORAOpenWorkspace/issues) |
+| Project files, diagrams, reports, website or organization profile | [Community issues](https://github.com/AIMORA-dev/.github/issues) |
+
+Check the [public run report](https://aimora-dev.github.io/AIMORAResources/public-case-run/) and search existing issues first. If you have new information about an existing problem, add it to that issue.
+
+## What helps us reproduce a result
+
+- Link the public case or manual page and identify the revision you used.
+- Say whether you opened a saved plot, processed a CSV or ran a new calculation.
+- Give the steps, expected behavior and observation. For software errors, include the operating system, runtime version and a short, redacted error message.
+- For a waveform, include the channel, terminal order, units, base quantities and time window. A breaker opening command and the first recorded voltage change can occur at different times.
+
+## Private inquiries
+
+Keep confidential networks, customer records, credentials and license files out of public reports. Follow the [security policy](https://github.com/AIMORA-dev/.github/blob/main/SECURITY.md) for sensitive reports. Use the [access guide](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md) for research notifications and industry agreements.

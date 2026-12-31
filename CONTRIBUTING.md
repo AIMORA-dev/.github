@@ -12,7 +12,7 @@ Choose a repository by the part of AIMORA you want to improve.
 | Website and interactive examples | [Website](https://github.com/AIMORA-dev/aimora-dev.github.io) |
 | Organization profile and community guidance | [Community](https://github.com/AIMORA-dev/.github) |
 
-Browse [first contributions](https://github.com/AIMORA-dev/AIMORAResources/labels/good%20first%20issue) or [discuss a study](https://github.com/AIMORA-dev/AIMORA.jl/discussions). Report reproducible defects in the repository that owns the affected component. Read its contribution terms before submitting changes.
+Browse [first contributions](https://github.com/AIMORA-dev/AIMORAResources/labels/good%20first%20issue) or [discuss a study](https://github.com/AIMORA-dev/AIMORA.jl/discussions). Use the [support directory](https://github.com/AIMORA-dev/.github/blob/main/SUPPORT.md) to find the issue tracker for each component. Read its contribution terms before submitting changes.
 
 Before a pull request:
 
