@@ -2,9 +2,9 @@
 
 ![AIMORA waveform cover](https://raw.githubusercontent.com/AIMORA-dev/.github/main/profile/waveform.png)
 
-AIMORA is a **power system simulation platform** for electromagnetic transient studies. Model electrical networks, schedule switching events and examine how voltages and currents change across equipment.
+AIMORA is a **power system simulation platform** for electromagnetic transient studies. Build a network, define switching events and examine voltage and current waveforms at equipment terminals.
 
-**[Explore a switching study](https://aimora-dev.github.io/switching/)** · [Documentation](https://aimora-dev.github.io/AIMORAResources/) · [Case library](https://aimora-dev.github.io/AIMORAResources/generated/case-library/) · [Access and licensing](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md)
+**[Try a free circuit example](https://aimora-dev.github.io/AIMORAResources/generated/rlc-step/)** · [Engineering manual](https://aimora-dev.github.io/AIMORAResources/) · [Case library](https://aimora-dev.github.io/AIMORAResources/generated/case-library/) · [AIMORA Center](https://aimora-access.ahmelkholy.workers.dev/account)
 
 ## Capacitor bank switching
 
@@ -28,6 +28,16 @@ Which breaker pole sees the highest recovery voltage? In Case 0007, all three po
 
 [All worked examples](https://aimora-dev.github.io/AIMORAResources/example-catalog/) · [Study availability](https://aimora-dev.github.io/AIMORAResources/generated/availability/) · [Engineering records](https://aimora-dev.github.io/AIMORAResources/benchmark-guide/)
 
+## Access
+
+| What you want to do | Where to start |
+| --- | --- |
+| Calculate and plot a circuit response | [Run the series RLC exercise](https://aimora-dev.github.io/AIMORAResources/generated/rlc-step/) without an account. |
+| Explore a switching event | [Replay the recorded study](https://aimora-dev.github.io/switching/) in your browser. |
+| Run your own production network study | [Apply for research access](https://aimora-access.ahmelkholy.workers.dev/research) or [discuss industrial use](https://aimora-access.ahmelkholy.workers.dev/contact). The Windows runtime is in pilot testing. |
+
+An account is free. Production simulation requires an approved license. Noncommercial research access is free after approval. Industrial use requires a paid agreement. [Licensing terms](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md)
+
 ## Working with AIMORA
 
 [Set up a project](https://github.com/AIMORA-dev/AIMORA.jl#set-up-a-project) · [API reference](https://aimora-dev.github.io/AIMORAResources/api/) · [Discuss a study](https://github.com/AIMORA-dev/AIMORA.jl/discussions) · [First contributions](https://github.com/AIMORA-dev/AIMORAResources/labels/good%20first%20issue) · [Get help](https://github.com/AIMORA-dev/.github/blob/main/SUPPORT.md)
@@ -48,7 +58,7 @@ flowchart LR
 | [AIMORAResources](https://github.com/AIMORA-dev/AIMORAResources) | Network cases, equipment catalogs, reference calculations and the manual |
 | [AIMORA.jl](https://github.com/AIMORA-dev/AIMORA.jl) | Network models, study configuration and results |
 | [AIMORAPlatform](https://github.com/AIMORA-dev/AIMORAPlatform) | Project files, network diagrams, data exchange and reports |
-| [AIMORAStudio](https://github.com/AIMORA-dev/AIMORAStudio) | Message definitions for client applications |
+| [AIMORAStudio](https://github.com/AIMORA-dev/AIMORAStudio) | Desktop application, user interface and client protocols |
 | [AIMORAOpenWorkspace](https://github.com/AIMORA-dev/AIMORAOpenWorkspace) | Pinned component versions for contributors |
 | [Website](https://github.com/AIMORA-dev/aimora-dev.github.io) | Platform overview and interactive studies |
 | [Community](https://github.com/AIMORA-dev/.github) | Contribution guides, licensing and public example checks |
@@ -63,4 +73,4 @@ flowchart LR
 
 ## Contact us
 
-[Apply for a research license](https://aimora-access.ahmelkholy.workers.dev/research) with your university email. Approved noncommercial research is free. Industry access requires confirmed payment. [View licensing terms](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md). Use [AIMORA Center](https://aimora-access.ahmelkholy.workers.dev/contact) for access, licensing or research collaboration.
+[Contact AIMORA Center](https://aimora-access.ahmelkholy.workers.dev/contact) for licensing, support or research collaboration. [Follow AIMORA on LinkedIn](https://www.linkedin.com/company/aimora-dev/) for project updates.
