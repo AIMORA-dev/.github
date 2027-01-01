@@ -4,9 +4,14 @@ To plan a study, review [study availability](https://aimora-dev.github.io/AIMORA
 
 ## Accounts and activation
 
-You can clone [OpenWorkspace](https://github.com/AIMORA-dev/AIMORAOpenWorkspace), edit models and run public tests without signing in. Anyone can [create an AIMORA Center account](https://aimora-access.ahmelkholy.workers.dev/account) with GitHub or a passkey. You can use the account for support without applying for a license.
+| Activity | Account | Access requirements |
+| --- | --- | --- |
+| Read the manual, clone [OpenWorkspace](https://github.com/AIMORA-dev/AIMORAOpenWorkspace), edit public models or run public tests | None | Follow the license for each component. |
+| Open the [native Studio editor](https://github.com/AIMORA-dev/AIMORAStudio/tree/dev) | Free account | Confirm the matching code in the browser. Packaged Windows builds can use a verified device license for offline startup. |
+| Run a production study through Studio or a script | Approved account | Activate a matching device license. The Windows runtime is in pilot testing. |
+| Evaluate or deploy software commercially | Contact AIMORA | Check each component’s terms. Request written permission for uses outside those terms. |
 
-Production studies require separate approval and activation. The [Windows launcher](https://github.com/AIMORA-dev/AIMORAOpenWorkspace#run-a-licensed-study-on-windows) is in pilot testing. The public checkout does not include the production runtime.
+[Create an account](https://aimora-access.ahmelkholy.workers.dev/account) with GitHub or a passkey. Use the same account for your application, Messages and Studio. A passkey account can register a backup passkey and create a single-use recovery code. Keep the code offline. See [account privacy](https://aimora-access.ahmelkholy.workers.dev/privacy).
 
 ## Production studies
 
@@ -16,7 +21,15 @@ Production studies require separate approval and activation. The [Windows launch
 | Commercial work, consulting or internal industry studies | A paid agreement is required. [Request a quote](https://aimora-access.ahmelkholy.workers.dev/contact) with the organization, intended use, number of engineers, sites and requested term. |
 | Sponsored or mixed academic and commercial work | [Describe the project](https://aimora-access.ahmelkholy.workers.dev/contact) and who will use the deliverables so the owner can clarify the terms. |
 
-The production solver remains private. The owner approves each license for three months or one year. Industry approval requires confirmed payment. The term begins when you accept your written agreement. Renewals require a new approval.
+The production solver remains private. The owner approves each license for three months or one year. Industry approval requires confirmed payment. The initial term begins when you accept the written agreement. Review an industrial offer in Center before arranging payment. Confirm payment arrangements privately through Messages.
+
+## Windows pilot
+
+AIMORA has not released a public installer. Approved users should arrange delivery through [Messages](https://aimora-access.ahmelkholy.workers.dev/contact) before accepting. Only install a signed package from AIMORA. Check the version and checksum provided with it.
+
+Use the Windows activation assistant to obtain the device code. Accept the agreement on the approved account, then download the license. [OpenWorkspace instructions](https://github.com/AIMORA-dev/AIMORAOpenWorkspace#run-a-licensed-study-on-windows) cover the first run.
+
+During the last 30 days, request an extension through Messages. Accept an approved renewal before expiry to add time to the existing end date. Install the new file with the renewal command. To replace a Windows device, submit its code in My licenses. The owner reviews transfers. Stop using the old installation after transfer. Previously issued offline copies can remain usable until expiry.
 
 [AIMORA Center](https://aimora-access.ahmelkholy.workers.dev/) is in pilot testing. Sign in with your account or use your research access key to read replies. Only Windows activation requires a device code. Keep contact details, confidential models and license information out of public issues.
 
