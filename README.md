@@ -13,6 +13,10 @@ AIMORA is a power system simulation platform. This repository maintains the publ
 
 For engineering work, start with the [case library](https://aimora-dev.github.io/AIMORAResources/generated/case-library/) or [worked examples](https://aimora-dev.github.io/AIMORAResources/example-catalog/). For a specific software revision, check the [compatibility notes](CHANGELOG.md) and [citation file](CITATION.cff).
 
+## Using AI tools
+
+AI tools and agents may help you learn AIMORA, run studies and build noncommercial projects. Commercial use, including commercial AI training, needs written permission. Keep license and attribution notices, and do not use AI to bypass activation or obtain the private solver. See the [AI use policy](https://github.com/AIMORA-dev/.github/blob/main/AI-USE.md).
+
 ## Licence
 
 This repository's AIMORA-authored content is distributed under the PolyForm Noncommercial License 1.0.0. Research, education, personal study, public-interest noncommercial use, and other purposes permitted by that licence are free; commercial use requires a separate written agreement with Ahmed Elkholy. Contact AIMORA at https://aimora-access.ahmelkholy.workers.dev/contact. There is no licence key, activation, telemetry, or technical feature restriction. Clearly identified third-party material retains its own terms, and copies received under an earlier licence retain those prior grants.

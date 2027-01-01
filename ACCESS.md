@@ -27,7 +27,9 @@ The production solver remains private. The owner approves each license for three
 
 AIMORA has not released a public installer. Approved users should arrange delivery through [Messages](https://aimora-access.ahmelkholy.workers.dev/contact) before accepting. Only install a signed package from AIMORA. Check the version and checksum provided with it.
 
-Use the Windows activation assistant to obtain the device code. Accept the agreement on the approved account, then download the license. [OpenWorkspace instructions](https://github.com/AIMORA-dev/AIMORAOpenWorkspace#run-a-licensed-study-on-windows) cover the first run.
+For builds with browser activation, open Studio or start your first interactive study. Match the code on your Windows computer to the one in Center, review the agreement and approve installation. Studio and scripts reuse the verified license in your Windows profile. For older packages use manual device-code entry and import. See [Windows activation](https://aimora-dev.github.io/AIMORAResources/solver-reference/#Activate-a-Windows-device).
+
+**Remember me** keeps an eligible customer signed in for up to one year. Your signed license controls the simulation period. Signing out ends the online session. An offline license can still run through its expiry.
 
 During the last 30 days, request an extension through Messages. Accept an approved renewal before expiry to add time to the existing end date. Install the new file with the renewal command. To replace a Windows device, submit its code in My licenses. The owner reviews transfers. Stop using the old installation after transfer. Previously issued offline copies can remain usable until expiry.
 
@@ -47,7 +49,7 @@ The files linked below govern use and redistribution. Account approval applies t
 | [Platform website](https://aimora-dev.github.io/) | [Website license](https://github.com/AIMORA-dev/aimora-dev.github.io/blob/main/LICENSE) |
 | Community material | [Community license](LICENSE) |
 
-AIMORA-authored public software generally uses PolyForm Noncommercial 1.0.0. Check the specific file or package before reuse. Third-party notices and data permissions remain in effect. For contributions, read the destination repository’s contribution terms before submitting a patch.
+AIMORA-authored public software generally uses PolyForm Noncommercial 1.0.0. Check the specific file or package before reuse. Third-party notices and data permissions remain in effect. AI tools may help you learn and build with AIMORA. See the [AI use policy](AI-USE.md). For contributions, read the destination repository’s contribution terms before submitting a patch.
 
 ## Industry inquiries
 
