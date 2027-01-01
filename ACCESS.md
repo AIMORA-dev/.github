@@ -47,7 +47,7 @@ The files linked below govern use and redistribution. Account approval applies t
 | [Platform website](https://aimora-dev.github.io/) | [Website license](https://github.com/AIMORA-dev/aimora-dev.github.io/blob/main/LICENSE) |
 | Community material | [Community license](LICENSE) |
 
-AIMORA-authored public software generally uses PolyForm Noncommercial 1.0.0. Check the specific file or package before reuse. Third-party notices and data permissions remain in effect. For contributions, read the destination repository’s contribution terms before submitting a patch.
+AIMORA-authored public software generally uses PolyForm Noncommercial 1.0.0. Check the specific file or package before reuse. Third-party notices and data permissions remain in effect. AI tools may help you learn and build with AIMORA. See the [AI use policy](AI-USE.md). For contributions, read the destination repository’s contribution terms before submitting a patch.
 
 ## Industry inquiries
 
