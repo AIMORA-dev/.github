@@ -59,7 +59,7 @@ flowchart LR
 
 [Roadmap](https://github.com/AIMORA-dev/.github/blob/main/ROADMAP.md) · [Release notes and compatibility](https://github.com/AIMORA-dev/.github/blob/main/CHANGELOG.md) · [Cite AIMORA](https://github.com/AIMORA-dev/.github/blob/main/CITATION.cff)
 
-AIMORA was launched by [Ahmed Elkholy](https://github.com/ahmelkholy) and [Mohamed Numira](https://github.com/MohamedNumair). [Website](https://aimora-dev.github.io/) · [LinkedIn](https://www.linkedin.com/company/aimora-dev/)
+[Staff](https://aimora-dev.github.io/staff/) · [Website](https://aimora-dev.github.io/) · [LinkedIn](https://www.linkedin.com/company/aimora-dev/)
 
 ## Contact us
 
