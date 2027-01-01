@@ -2,6 +2,12 @@
 
 To plan a study, review [study availability](https://aimora-dev.github.io/AIMORAResources/study-reference/) and the [production requirements](https://aimora-dev.github.io/AIMORAResources/solver-reference/).
 
+## Accounts and activation
+
+You can clone [OpenWorkspace](https://github.com/AIMORA-dev/AIMORAOpenWorkspace), edit models and run public tests without signing in. Anyone can [create an AIMORA Center account](https://aimora-access.ahmelkholy.workers.dev/account) with GitHub or a passkey. You can use the account for support without applying for a license.
+
+Production studies require separate approval and activation. The [Windows launcher](https://github.com/AIMORA-dev/AIMORAOpenWorkspace#run-a-licensed-study-on-windows) is in pilot testing. The public checkout does not include the production runtime.
+
 ## Production studies
 
 | Intended use | How to obtain access |
@@ -10,9 +16,9 @@ To plan a study, review [study availability](https://aimora-dev.github.io/AIMORA
 | Commercial work, consulting or internal industry studies | A paid agreement is required. [Request a quote](https://aimora-access.ahmelkholy.workers.dev/contact) with the organization, intended use, number of engineers, sites and requested term. |
 | Sponsored or mixed academic and commercial work | [Describe the project](https://aimora-access.ahmelkholy.workers.dev/contact) and who will use the deliverables so the owner can clarify the terms. |
 
-The production solver remains private. The owner approves each account for three months or one year. Industry approval requires confirmed payment. The term begins when you accept your written agreement. Renewals require a new approval.
+The production solver remains private. The owner approves each license for three months or one year. Industry approval requires confirmed payment. The term begins when you accept your written agreement. Renewals require a new approval.
 
-[AIMORA Center](https://aimora-access.ahmelkholy.workers.dev/) is in pilot testing. Use GitHub or your research access key to read replies. Only Windows activation requires a device code. Keep contact details, confidential models and license information out of public issues.
+[AIMORA Center](https://aimora-access.ahmelkholy.workers.dev/) is in pilot testing. Sign in with your account or use your research access key to read replies. Only Windows activation requires a device code. Keep contact details, confidential models and license information out of public issues.
 
 ## Public repositories
 
