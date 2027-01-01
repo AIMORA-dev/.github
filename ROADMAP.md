@@ -5,7 +5,7 @@ These are priorities for review. No delivery dates or future capabilities are gu
 | Priority | What an external reviewer should be able to verify |
 | --- | --- |
 | Improve public examples | Resolve the six import failures in the [public run report](https://aimora-dev.github.io/AIMORAResources/public-case-run/) and document which network cases run with the public installation. |
-| Extend switching studies | Record breaker currents and a longer voltage trace for [Case 0007](https://aimora-dev.github.io/switching/) to examine current interruption and the next crest on pole A. |
+| Extend switching studies | Record breaker currents and switch states alongside the voltages for [Case 0007](https://aimora-dev.github.io/switching/) to identify when each pole interrupts current. |
 | Expand transient benchmarks | Pair each [archived network case](https://github.com/AIMORA-dev/AIMORAResources/blob/main/GALLERY.md) with a clearly identified independent solution, matching units and an error criterion set before comparison. |
 | Prepare public releases | Record tested package combinations, publish release notes, and archive tagged public versions after review. |
 | Improve access | Document installation and support for licensed users while keeping the public examples reproducible on their own. |

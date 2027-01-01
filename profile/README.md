@@ -14,7 +14,7 @@ Which breaker pole sees the highest recovery voltage? In Case 0007, all three po
   <a href="https://aimora-dev.github.io/switching/"><img src="https://aimora-dev.github.io/AIMORAResources/generated/breaker-voltage.svg" width="610" alt="Archived simulation of voltages across poles A, B and C over 50 milliseconds. Pole C has the largest positive crest."></a>
 </p>
 
-[Replay the archived simulation](https://aimora-dev.github.io/switching/) in your browser, or [open the notebook](https://github.com/AIMORA-dev/.github/blob/main/examples/Switching.ipynb) to see how the recording window affects the peak you find.
+[Replay the archived simulation](https://aimora-dev.github.io/switching/) in your browser, or [open the notebook](https://github.com/AIMORA-dev/.github/blob/main/examples/Switching.ipynb) to see how the recording window affects which crest is reported.
 
 ## Engineering studies
 
