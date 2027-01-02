@@ -72,7 +72,7 @@ with writer.saving(fig,str(out/"switching.mp4"),100):
         caption.set_text("All three poles receive an opening command at 1 ms." if frame<75 else
                          "The bank retains charge as the supply voltage swings." if frame<178 else
                          "Pole C reaches 2.515 pu at 44.45 ms." if frame<245 else
-                         "Pole A peaks at the last sample. Extend the record to check the next crest.")
+                         "Pole A reaches about 1.881 pu at 16.65, 33.35 and 50 ms.")
         if frame>=178:
             j = np.argmax(abs(poles[2]))
             marker.set_data([t[j]],[poles[2][j]])
