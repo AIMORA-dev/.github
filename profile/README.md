@@ -34,6 +34,7 @@ Which breaker pole sees the highest recovery voltage? In Case 0007, all three po
 | --- | --- |
 | Inspect a recorded response | [Read the AIMORA RLC waveform](https://aimora-dev.github.io/AIMORAResources/generated/capacitor-peak/) without an account. |
 | Explore a switching event | [Replay the recorded study](https://aimora-dev.github.io/switching/) in your browser. |
+| Use Codex or Claude Code | [Install AIMORA Skills and inspect a recorded waveform](https://aimora-dev.github.io/ai/) in your workspace. |
 | Run your own production network study | [Apply for research access](https://aimora-access.ahmelkholy.workers.dev/research) or [discuss industrial use](https://aimora-access.ahmelkholy.workers.dev/contact). The Windows runtime is in pilot testing. |
 
 An account is free. Production simulation requires an approved license. Noncommercial research access is free after approval. Industrial use requires a paid agreement. [Licensing terms](https://github.com/AIMORA-dev/.github/blob/main/ACCESS.md)

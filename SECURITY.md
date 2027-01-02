@@ -3,12 +3,15 @@
 ## Reporting
 
 Report vulnerabilities through GitHub private vulnerability reporting in the
-affected repository when it is available. If that route is unavailable,
+affected repository when it is available. Otherwise, use
+[AIMORA Center](https://aimora-access.ahmelkholy.workers.dev/contact) to request a
+private reporting channel. Sign in, choose **Support** and include only the repository name and a short description
+of the affected feature in that initial message.
 
 Do not disclose credentials, proprietary source, private qualification
 evidence, personal data, or exploit details in a public issue or Discussion.
-Include the affected repository and revision, impact, reproduction steps, and
-any suggested mitigation.
+In the private report, include the affected revision, impact, reproduction
+steps and any suggested mitigation.
 
 ## Scope
 
