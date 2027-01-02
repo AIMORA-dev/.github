@@ -60,6 +60,7 @@ flowchart LR
 | [AIMORAPlatform](https://github.com/AIMORA-dev/AIMORAPlatform) | Project files, network diagrams, data exchange and reports |
 | [AIMORAStudio](https://github.com/AIMORA-dev/AIMORAStudio) | Desktop application, user interface and client protocols |
 | [AIMORAOpenWorkspace](https://github.com/AIMORA-dev/AIMORAOpenWorkspace) | Pinned component versions for contributors |
+| [AIMORASkills](https://github.com/AIMORA-dev/AIMORASkills) | AI assistant tools for case search, study inputs and Studio drawings |
 | [Website](https://github.com/AIMORA-dev/aimora-dev.github.io) | Platform overview and interactive studies |
 | [Community](https://github.com/AIMORA-dev/.github) | Contribution guides, licensing and public example checks |
 
